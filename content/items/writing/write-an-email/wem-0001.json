@@ -1,0 +1,27 @@
+{
+  "id": "wem-0001",
+  "task": "write-an-email",
+  "formatVersion": 1,
+  "cefr": "B1",
+  "difficulty": 0.4,
+  "topic": "study group",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "scenario": "You are in a study group for your biology class. The group meets every Thursday evening in the library. This week you got a new part-time job, and your first shift is on Thursday evening, so you cannot go to the meeting. The group is reviewing chapter 6 for next week's quiz. Write an email to Daniel, a classmate who organizes the group.",
+    "recipient": {
+      "name": "Daniel Ortiz",
+      "role": "Classmate and study group organizer"
+    },
+    "tasks": [
+      "Explain why you cannot come to the meeting this Thursday.",
+      "Ask Daniel to share the group's notes on chapter 6.",
+      "Suggest a different way or time for you to catch up with the group."
+    ]
+  },
+  "review": {}
+}

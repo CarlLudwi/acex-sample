@@ -1,0 +1,38 @@
+{
+  "id": "bas-0001",
+  "task": "build-a-sentence",
+  "formatVersion": 1,
+  "cefr": "A2",
+  "difficulty": 0.2,
+  "topic": "library",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "context": {
+      "speaker": "Hannah",
+      "text": "I need to return these books before I go home."
+    },
+    "response": {
+      "speaker": "Omar",
+      "before": "",
+      "after": "today?",
+      "chunks": ["What time", "does", "the library", "close"]
+    },
+    "distractors": ["closes"],
+    "alternatives": [],
+    "explanation": "A direct question with \"what time\" needs the helper \"does\" before the subject: What time + does + the library + close. After \"does\", the verb stays in the base form, so \"closes\" is wrong."
+  },
+  "review": {
+    "blindCheck": {
+      "by": "claude-code subagent (claude-opus-5-5)",
+      "date": "2026-11-11",
+      "contentHash": "a8086de46f34c414",
+      "result": "agree",
+      "notes": []
+    }
+  }
+}

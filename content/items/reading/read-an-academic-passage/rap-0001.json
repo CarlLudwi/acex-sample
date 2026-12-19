@@ -1,0 +1,89 @@
+{
+  "id": "rap-0001",
+  "task": "read-an-academic-passage",
+  "formatVersion": 1,
+  "cefr": "B1",
+  "difficulty": 0.3,
+  "topic": "biology",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "title": "Why Leaves Change Color",
+    "passage": "Every autumn in many parts of the world, the leaves of trees turn from green to yellow, orange, and red. To understand this change, we need to look closely at the substances inside a leaf. During spring and summer, leaves contain large amounts of chlorophyll, a green substance that plants use to make food from sunlight. Because there is so much chlorophyll, it hides the other colors in the leaf.\n\nLeaves also contain yellow and orange substances called carotenoids, which are present throughout the year but are usually covered by the green. As autumn arrives, the days become shorter and the temperatures at night become cooler. In response to these changes, trees gradually stop producing new chlorophyll, and the chlorophyll that remains in the leaves breaks down. As the green fades, the yellow and orange colors that were there all along become visible.\n\nRed colors, however, have a different origin. In some trees, such as many maples, the leaves produce new red substances in autumn. Bright, sunny days followed by cool nights tend to produce the strongest reds. For this reason, the same forest can look more colorful in some years than in others.",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "main-idea",
+        "stem": "What is the passage mainly about?",
+        "options": [
+          "Why the leaves of many trees change color in autumn",
+          "How trees use sunlight to make their own food",
+          "Why maple trees are more colorful than other trees",
+          "How cooler weather damages the leaves of trees"
+        ],
+        "answer": 0,
+        "explanation": "The whole passage explains where the yellow, orange, and red colors of autumn leaves come from. B is only background in paragraph 1, C is a detail about one example (and the passage does not compare maples with all trees), and D is never stated."
+      },
+      {
+        "id": "q2",
+        "type": "detail",
+        "stem": "According to the passage, why are carotenoids usually not visible in summer?",
+        "options": [
+          "Trees do not produce them until the days get shorter.",
+          "Strong summer sunlight breaks them down.",
+          "Large amounts of chlorophyll hide them.",
+          "They are found only in the leaves of maple trees."
+        ],
+        "answer": 2,
+        "explanation": "Paragraph 1 says chlorophyll \"hides the other colors in the leaf,\" and paragraph 2 says carotenoids \"are usually covered by the green.\" A is wrong because carotenoids are \"present throughout the year.\" B is never stated. D confuses carotenoids with the red substances in maples."
+      },
+      {
+        "id": "q3",
+        "type": "vocabulary",
+        "stem": "The word \"fades\" in the passage is closest in meaning to",
+        "options": ["spreads", "disappears", "returns", "darkens"],
+        "answer": 1,
+        "explanation": "As the chlorophyll breaks down, the green slowly goes away, so the hidden colors become visible. \"Fades\" means disappears gradually. The green does not spread, return, or darken."
+      },
+      {
+        "id": "q4",
+        "type": "inference",
+        "stem": "What can be inferred about an autumn with many cloudy days?",
+        "options": [
+          "The leaves will stay green for the whole season.",
+          "The yellow and orange colors will not appear.",
+          "Trees will make more chlorophyll than usual.",
+          "The red colors in the forest may be less bright."
+        ],
+        "answer": 3,
+        "explanation": "The passage says bright, sunny days followed by cool nights \"tend to produce the strongest reds,\" so fewer sunny days probably means weaker reds. A and C are wrong because shorter days and cooler nights make trees stop producing chlorophyll. B is wrong because yellow and orange are present all along."
+      },
+      {
+        "id": "q5",
+        "type": "detail",
+        "stem": "According to the passage, how are red colors different from yellow and orange colors?",
+        "options": [
+          "They are newly produced by some leaves in autumn.",
+          "They are present in leaves throughout the year.",
+          "They appear in the leaves of every kind of tree.",
+          "They help the tree to make more chlorophyll."
+        ],
+        "answer": 0,
+        "explanation": "Paragraph 3 says that in some trees \"the leaves produce new red substances in autumn.\" B describes yellow and orange carotenoids, not reds. C is wrong because the passage says \"in some trees.\" D is never stated."
+      }
+    ]
+  },
+  "review": {
+    "blindCheck": {
+      "by": "claude-code subagent (claude-opus-5-5)",
+      "date": "2026-11-11",
+      "contentHash": "afb62f8776efe41f",
+      "result": "agree",
+      "notes": []
+    }
+  }
+}

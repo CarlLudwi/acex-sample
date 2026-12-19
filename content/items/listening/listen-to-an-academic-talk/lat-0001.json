@@ -1,0 +1,127 @@
+{
+  "id": "lat-0001",
+  "task": "listen-to-an-academic-talk",
+  "formatVersion": 1,
+  "cefr": "B1",
+  "difficulty": 0.35,
+  "topic": "biology",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "context": "Listen to part of a talk in a biology class.",
+    "speakers": [
+      {
+        "id": "A",
+        "role": "professor",
+        "gender": "female",
+        "accent": "us"
+      }
+    ],
+    "script": [
+      {
+        "speaker": "A",
+        "text": "OK, everyone, let's get started. Today we're going to look at an animal that's famous for living in the desert: the camel. And I want to begin with a question. What do you think is inside a camel's hump?"
+      },
+      {
+        "speaker": "A",
+        "text": "A lot of people say water. It's a very common idea. But actually, that's not true. The hump is mostly fat."
+      },
+      {
+        "speaker": "A",
+        "text": "So why is that useful? Well, in the desert, food can be hard to find. When a camel can't find enough to eat, its body uses the fat in the hump for energy. If a camel goes without food for a long time, the hump gets smaller, and it can even fall over to one side."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, here's another interesting point. Keeping the fat in one place, on its back, also helps the camel stay cool. Think about it. If the fat were spread all over its body, like a warm coat, it would be much harder for the camel to lose heat."
+      },
+      {
+        "speaker": "A",
+        "text": "And what about water? Well, camels can go for days without drinking. Then, when they do find water, they can drink a huge amount very quickly. A thirsty camel can drink about a hundred liters in around ten minutes."
+      },
+      {
+        "speaker": "A",
+        "text": "So, to sum up: the hump doesn't store water. It stores fat, and that fat gives the camel energy and helps it deal with the desert heat."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "main-idea",
+        "stem": "What is the talk mainly about?",
+        "options": [
+          "How camels find water in the desert",
+          "What a camel's hump contains and why it is useful",
+          "Why camels can carry heavy loads for a long time",
+          "How camels lose weight when the weather is hot"
+        ],
+        "answer": 1,
+        "explanation": "The professor asks what is inside the hump, says it is mostly fat, and explains how the fat helps the camel. A is wrong because the talk does not say how camels find water. C is never mentioned. D is wrong because the hump gets smaller when the camel has no food, not because of hot weather."
+      },
+      {
+        "id": "q2",
+        "type": "detail",
+        "stem": "According to the professor, what is inside a camel's hump?",
+        "options": [
+          "Mostly fat",
+          "Mostly water",
+          "Mostly muscle",
+          "Water and fat in equal amounts"
+        ],
+        "answer": 0,
+        "explanation": "The professor says, \"The hump is mostly fat.\" B is the common idea that she says is \"not true.\" C is never mentioned. D is wrong because she says the hump \"doesn't store water.\""
+      },
+      {
+        "id": "q3",
+        "type": "detail",
+        "stem": "What happens to the hump when a camel goes without food for a long time?",
+        "options": [
+          "It fills up with water from the camel's body.",
+          "It becomes harder and helps the camel stay cool.",
+          "It grows larger so that it can store more energy.",
+          "It gets smaller and may fall over to one side."
+        ],
+        "answer": 3,
+        "explanation": "The professor says that without food \"the hump gets smaller, and it can even fall over to one side.\" A is wrong because the hump does not store water. B mixes in the point about staying cool, which is about where the fat is, not about going without food. C is the opposite of what happens."
+      },
+      {
+        "id": "q4",
+        "type": "inference",
+        "stem": "What can be inferred about a camel with a large, firm hump?",
+        "options": [
+          "It has recently drunk a lot of water.",
+          "It is having trouble staying cool.",
+          "It has probably had enough food lately.",
+          "It has not found food for several days."
+        ],
+        "answer": 2,
+        "explanation": "The hump stores fat and gets smaller when the camel goes without food, so a large hump suggests the camel has been eating well. A is wrong because the hump does not hold water. B is not supported; the fat on the back helps the camel stay cool. D is the opposite: a camel without food would have a smaller hump."
+      },
+      {
+        "id": "q5",
+        "type": "function",
+        "stem": "Why does the professor mention a warm coat?",
+        "options": [
+          "To explain why keeping fat in one place helps a camel stay cool",
+          "To describe how camels stay warm on cold nights in the desert",
+          "To compare the camel's hump to the clothes people wear in the desert",
+          "To show that camels have thicker fur than most other animals"
+        ],
+        "answer": 0,
+        "explanation": "She says that if the fat were spread all over the body \"like a warm coat,\" it would be harder for the camel to lose heat. So the comparison explains why fat in one place helps the camel stay cool. B, C and D are never discussed: she does not talk about cold nights, people's clothes, or fur."
+      }
+    ]
+  },
+  "review": {
+    "blindCheck": {
+      "by": "claude-code subagent (claude-opus-5-5)",
+      "date": "2026-11-11",
+      "contentHash": "f13f63deff18bdd1",
+      "result": "agree",
+      "notes": []
+    }
+  }
+}

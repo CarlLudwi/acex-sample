@@ -1,0 +1,38 @@
+{
+  "id": "tai-0001",
+  "task": "take-an-interview",
+  "formatVersion": 1,
+  "cefr": "B1",
+  "difficulty": 0.4,
+  "topic": "education",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "scenario": "You have agreed to take part in a research study about how students prepare for tests. A university researcher will ask you some questions. Answer each question as fully as you can.",
+    "interviewer": {
+      "id": "A",
+      "role": "researcher",
+      "gender": "female",
+      "accent": "us"
+    },
+    "questions": [
+      {
+        "text": "Let's start with your own routine. When and where do you usually study for an important test?"
+      },
+      {
+        "text": "Think about a time when you prepared well for a test. What did you do, and how did it help you?"
+      },
+      {
+        "text": "Some students like to study alone, but others prefer to study in a group. Which do you prefer, and why?"
+      },
+      {
+        "text": "Many schools now give students fewer tests and more projects. Do you think this is a good change? Why or why not?"
+      }
+    ]
+  },
+  "review": {}
+}

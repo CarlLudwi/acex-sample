@@ -1,0 +1,55 @@
+{
+  "id": "lcr-0001",
+  "task": "listen-and-choose-a-response",
+  "formatVersion": 1,
+  "cefr": "A1",
+  "difficulty": 0.1,
+  "topic": "library",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "context": "Listen to a student speaking to a librarian.",
+    "speakers": [
+      {
+        "id": "A",
+        "role": "student",
+        "gender": "female",
+        "accent": "us"
+      }
+    ],
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Excuse me, where can I find the dictionaries?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "best-response",
+        "stem": "Choose the best response.",
+        "options": [
+          "They're on the second floor.",
+          "Yes, I found it yesterday.",
+          "It's a very good dictionary.",
+          "You can borrow them for two weeks."
+        ],
+        "answer": 0,
+        "explanation": "The student asks where the dictionaries are, and (A) gives a place. (B) answers a yes/no question about the past. (C) repeats 'dictionary' but does not say where. (D) answers 'How long can I borrow them?'"
+      }
+    ]
+  },
+  "review": {
+    "blindCheck": {
+      "by": "claude-code subagent (claude-opus-5-5)",
+      "date": "2026-11-11",
+      "contentHash": "25e2c7a50402e31e",
+      "result": "agree",
+      "notes": []
+    }
+  }
+}

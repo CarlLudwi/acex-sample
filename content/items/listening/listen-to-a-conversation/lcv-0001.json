@@ -1,0 +1,112 @@
+{
+  "id": "lcv-0001",
+  "task": "listen-to-a-conversation",
+  "formatVersion": 1,
+  "cefr": "A2",
+  "difficulty": 0.2,
+  "topic": "library",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "context": "Listen to a conversation between two students.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Emma",
+        "role": "student",
+        "gender": "female",
+        "accent": "us"
+      },
+      {
+        "id": "B",
+        "name": "Tom",
+        "role": "student",
+        "gender": "male",
+        "accent": "uk"
+      }
+    ],
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Hi, Tom. Are you going to the library?"
+      },
+      {
+        "speaker": "B",
+        "text": "Yeah, I need to return this book. It's due today."
+      },
+      {
+        "speaker": "A",
+        "text": "Oh, the library closes early today. At four o'clock, I think."
+      },
+      {
+        "speaker": "B",
+        "text": "Really? What time is it now?"
+      },
+      {
+        "speaker": "A",
+        "text": "It's three thirty."
+      },
+      {
+        "speaker": "B",
+        "text": "OK, I'd better go now, then. Do you want to come?"
+      },
+      {
+        "speaker": "A",
+        "text": "I can't. I have a class at four. But can you take my book back too? It's this one."
+      },
+      {
+        "speaker": "B",
+        "text": "Sure, no problem. Give it to me."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "type": "detail",
+        "stem": "Why is the man going to the library?",
+        "options": [
+          "To borrow a new book",
+          "To return a book",
+          "To meet a classmate",
+          "To study for a class"
+        ],
+        "answer": 1,
+        "explanation": "Tom says, \"I need to return this book. It's due today.\" He does not say he will borrow a book, meet anyone there, or study; the class at four is the woman's."
+      },
+      {
+        "id": "q2",
+        "type": "detail",
+        "stem": "What time does the library close today?",
+        "options": ["At three o'clock", "At three thirty", "At four thirty", "At four o'clock"],
+        "answer": 3,
+        "explanation": "The woman says the library \"closes early today. At four o'clock.\" Three thirty is the time now, and three o'clock and four thirty are not mentioned."
+      },
+      {
+        "id": "q3",
+        "type": "detail",
+        "stem": "What does the woman ask the man to do?",
+        "options": [
+          "Take her book back to the library",
+          "Go to her class with her at four",
+          "Wait for her until her class ends",
+          "Lend her the book he is carrying"
+        ],
+        "answer": 0,
+        "explanation": "The woman asks, \"Can you take my book back too?\" She cannot go with him because she has a class, and she does not ask him to wait or to lend her his book."
+      }
+    ]
+  },
+  "review": {
+    "blindCheck": {
+      "by": "claude-code subagent (claude-opus-5-5)",
+      "date": "2026-11-11",
+      "contentHash": "a6884f71a95a5a92",
+      "result": "agree",
+      "notes": []
+    }
+  }
+}

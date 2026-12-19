@@ -1,0 +1,47 @@
+{
+  "id": "lar-0001",
+  "task": "listen-and-repeat",
+  "formatVersion": 1,
+  "cefr": "A2",
+  "difficulty": 0.25,
+  "topic": "dining",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "scenario": "You are at an orientation for new students. A dining hall supervisor is explaining how the dining hall works. Listen and repeat what she says.",
+    "speaker": {
+      "id": "A",
+      "role": "dining hall supervisor",
+      "gender": "female",
+      "accent": "us"
+    },
+    "sentences": [
+      {
+        "text": "Welcome to the dining hall."
+      },
+      {
+        "text": "We're open every day of the week."
+      },
+      {
+        "text": "Please show your student card at the door."
+      },
+      {
+        "text": "You can take as much food as you want."
+      },
+      {
+        "text": "Hot meals are served at the big counter on your left."
+      },
+      {
+        "text": "When you're done, please leave your tray on the shelf near the exit."
+      },
+      {
+        "text": "If you have an allergy, just ask the cooks, who'll tell you what's in each dish."
+      }
+    ]
+  },
+  "review": {}
+}

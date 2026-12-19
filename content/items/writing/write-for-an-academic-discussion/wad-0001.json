@@ -1,0 +1,32 @@
+{
+  "id": "wad-0001",
+  "task": "write-for-an-academic-discussion",
+  "formatVersion": 1,
+  "cefr": "B1",
+  "difficulty": 0.4,
+  "topic": "urban planning",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "course": "Introduction to Urban Planning",
+    "professor": {
+      "name": "Dr. Mitchell",
+      "post": "This week we are looking at how cities use their streets. Some cities have closed busy streets in the center of town to cars and made them open only to people walking and cycling. Supporters say these streets become safer and more pleasant. Others say that closing streets makes it harder for people to reach shops and work. Imagine that our city is planning to close its main shopping street to cars. Do you think this is a good idea? Why or why not?"
+    },
+    "students": [
+      {
+        "name": "Priya",
+        "post": "I think it is a good idea. When there are no cars, families can walk slowly, children are safer, and cafes can put tables outside. I visited a city with a street like this, and it was full of people in the evening. I think more visitors would come to the shops, not fewer."
+      },
+      {
+        "name": "Tom",
+        "post": "I don't agree. Many people who shop downtown live far away, and the buses in our city are not very frequent. Older people and people who carry heavy bags need to park close to the stores. If the street closes, I think some of them will just go to the big shopping mall outside the city instead."
+      }
+    ]
+  },
+  "review": {}
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ctw-0001",
+  "task": "complete-the-words",
+  "formatVersion": 1,
+  "cefr": "B1",
+  "difficulty": 0.35,
+  "topic": "meteorology",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "passage": "Clouds form when warm, moist air rises into the atmosphere and gradually cools down. As [[the]] air [[gets]] colder, [[it]] cannot [[hold]] as [[much]] water [[vapor|vapour]] as [[before]]. The [[extra]] water [[turns]] into [[tiny]] drops of liquid, which collect around microscopic particles of dust floating in the atmosphere. Millions of these droplets together create the clouds that are visible in the sky. When the droplets combine and become too heavy to remain in the air, they fall to the ground as rain."
+  },
+  "review": {
+    "blindCheck": {
+      "by": "claude-code subagent (claude-opus-5-5)",
+      "date": "2026-11-11",
+      "contentHash": "5151f3a1152ccee6",
+      "result": "agree",
+      "notes": []
+    }
+  }
+}

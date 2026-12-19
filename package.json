@@ -1,0 +1,22 @@
+{
+  "name": "acex-sample",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sample code and questions from ACEX, a practice site for the TOEFL iBT test (2026 format).",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "tsc --noEmit && vitest run",
+    "test": "vitest run",
+    "content:check": "tsx scripts/check-content.ts"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0"
+  }
+}

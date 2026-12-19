@@ -1,0 +1,51 @@
+{
+  "id": "rdl-0001",
+  "task": "read-in-daily-life",
+  "formatVersion": 1,
+  "cefr": "A2",
+  "difficulty": 0.2,
+  "topic": "library",
+  "source": {
+    "kind": "generated",
+    "by": "claude-code",
+    "model": "claude-opus-5-5",
+    "date": "2026-11-11"
+  },
+  "content": {
+    "genre": "notice",
+    "title": "Library Notice",
+    "text": "Westfield Library\n\nFrom Monday, March 3, the library will close at 6:00 p.m. instead of 9:00 p.m.\n\nThe study rooms on the second floor will be closed for painting all week. Please use the tables on the first floor.",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "detail",
+        "stem": "What time will the library close from March 3?",
+        "options": ["At 3:00 p.m.", "At 6:00 p.m.", "At 9:00 p.m.", "At 10:00 p.m."],
+        "answer": 1,
+        "explanation": "The notice says the library \"will close at 6:00 p.m. instead of 9:00 p.m.\" 9:00 p.m. is the old closing time, 3 is the date (March 3), and 10:00 p.m. is not mentioned."
+      },
+      {
+        "id": "q2",
+        "type": "detail",
+        "stem": "Why are the study rooms closed this week?",
+        "options": [
+          "They are too small.",
+          "They are full of new books.",
+          "They are used for classes.",
+          "They are being painted."
+        ],
+        "answer": 3,
+        "explanation": "The study rooms \"will be closed for painting all week.\" The notice says nothing about their size, about books, or about classes."
+      }
+    ]
+  },
+  "review": {
+    "blindCheck": {
+      "by": "claude-code subagent (claude-opus-5-5)",
+      "date": "2026-11-11",
+      "contentHash": "32081ec36b428fe2",
+      "result": "agree",
+      "notes": []
+    }
+  }
+}
